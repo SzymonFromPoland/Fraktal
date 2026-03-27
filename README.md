@@ -1,2 +1,2 @@
 # Fraktal
-yes
+Just launch main and watch.
